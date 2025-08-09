@@ -1,0 +1,72 @@
+.btn {
+  font-family: inherit;
+  font-weight: 500;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+  text-decoration: none;
+  display: inline-block;
+  text-align: center;
+}
+
+.btn:focus {
+  outline: 2px solid #646cff;
+  outline-offset: 2px;
+}
+
+/* Variants */
+.btn--primary {
+  background-color: #646cff;
+  color: white;
+  border-color: #646cff;
+}
+
+.btn--primary:hover:not(.btn--disabled) {
+  background-color: #535bf2;
+  border-color: #535bf2;
+}
+
+.btn--secondary {
+  background-color: transparent;
+  color: #646cff;
+  border-color: #646cff;
+}
+
+.btn--secondary:hover:not(.btn--disabled) {
+  background-color: #646cff;
+  color: white;
+}
+
+.btn--danger {
+  background-color: #dc3545;
+  color: white;
+  border-color: #dc3545;
+}
+
+.btn--danger:hover:not(.btn--disabled) {
+  background-color: #c82333;
+  border-color: #bd2130;
+}
+
+/* Sizes */
+.btn--small {
+  padding: 0.4rem 0.8rem;
+  font-size: 0.875rem;
+}
+
+.btn--medium {
+  padding: 0.6rem 1.2rem;
+  font-size: 1rem;
+}
+
+.btn--large {
+  padding: 0.8rem 1.6rem;
+  font-size: 1.125rem;
+}
+
+/* Disabled state */
+.btn--disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
